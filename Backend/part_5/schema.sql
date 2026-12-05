@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS node_sql_app;
+USE node_sql_app;
+
+DROP TABLE IF EXISTS user;
+
+CREATE TABLE user (
+  id CHAR(36) PRIMARY KEY,
+  username VARCHAR(50) UNIQUE NOT NULL,
+  email VARCHAR(100) UNIQUE NOT NULL,
+  password VARCHAR(50) NOT NULL
+);

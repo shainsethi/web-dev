@@ -180,6 +180,24 @@ Learn how to design RESTful routes by building a complete posts app.
 - **Reference Notes**: [Backend Part 4 Study Guide (part_4.md)](Backend/part_4/part_4.md)
 - **Practice Folder**: [Backend/part_4/](Backend/part_4/)
 
+### 🗄️ Module 29: SQL Part 1 (Starting with SQL)
+Learn what databases are and create your first MySQL tables.
+- **Topics**: Databases, SQL vs NoSQL, tables, MySQL installation, `CREATE DATABASE`, `USE`, `SHOW`, data types, constraints, primary and foreign keys, `INSERT`, and `SELECT`.
+- **Reference Notes**: [SQL Part 1 Study Guide (sql_part_1.md)](Backend/sql_part_1/sql_part_1.md)
+- **Practice Folder**: [Backend/sql_part_1/](Backend/sql_part_1/)
+
+### 🗄️ Module 30: SQL Part 2 (Queries & Changes)
+Learn to filter, sort, group, and change data.
+- **Topics**: `WHERE`, operators, `LIMIT`, `ORDER BY`, aggregate functions, `GROUP BY`, `HAVING`, clause order, `UPDATE`, `DELETE`, `ALTER`, `TRUNCATE`, and practice questions.
+- **Reference Notes**: [SQL Part 2 Study Guide (sql_part_2.md)](Backend/sql_part_2/sql_part_2.md)
+- **Practice Folder**: [Backend/sql_part_2/](Backend/sql_part_2/)
+
+### 🖥️ Module 31: Backend Part 5 (Node with SQL)
+Connect Express to MySQL by building a small users app.
+- **Topics**: Faker, the mysql2 package, running SQL files, the user table, placeholders, bulk inserts, routing, home, show, edit, and update routes.
+- **Reference Notes**: [Backend Part 5 Study Guide (part_5.md)](Backend/part_5/part_5.md)
+- **Practice Folder**: [Backend/part_5/](Backend/part_5/)
+
 ---
 
 ## 📈 Learning Recommendations

@@ -1,0 +1,10 @@
+USE college;
+
+ALTER TABLE student ADD COLUMN age INT NOT NULL DEFAULT 19;
+ALTER TABLE student MODIFY COLUMN age VARCHAR(3);
+ALTER TABLE student CHANGE COLUMN age stu_age INT;
+ALTER TABLE student DROP COLUMN stu_age;
+ALTER TABLE student RENAME TO learner;
+ALTER TABLE learner RENAME TO student;
+
+DESCRIBE student;

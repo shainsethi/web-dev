@@ -119,3 +119,72 @@ Study guide: [part_4.md](part_4/part_4.md). Run `npm install` once inside `Backe
 | **09** | **Update Route** | [09_update_route.js](part_4/09_update_route.js) | Change a post with PATCH. |
 | **10** | **Edit Route** | [10_edit_route.js](part_4/10_edit_route.js) | Edit through an HTML form. |
 | **11** | **Destroy Route** | [11_destroy_route.js](part_4/11_destroy_route.js) | Delete a post. |
+
+---
+
+## 🗺️ SQL Part 1 Chapters: Starting with SQL
+
+Study guide: [sql_part_1.md](sql_part_1/sql_part_1.md). Install MySQL, then run each file in order from `Backend/sql_part_1/` with `mysql -u root -p < 07_first_database.sql`.
+
+| Chapter | Topic | Code File Link | Description |
+| :---: | :--- | :--- | :--- |
+| **01** | **What is a Database?** | [Guide](sql_part_1/sql_part_1.md) | Store data that lasts. |
+| **02** | **SQL vs NoSQL** | [Guide](sql_part_1/sql_part_1.md) | Compare tables and documents. |
+| **03** | **What is SQL?** | [Guide](sql_part_1/sql_part_1.md) | Learn the query language. |
+| **04** | **What is a Table?** | [Guide](sql_part_1/sql_part_1.md) | Rows and columns. |
+| **05** | **(Windows) Installation** | [Guide](sql_part_1/sql_part_1.md) | Install MySQL on Windows. |
+| **06** | **(Mac) Installation** | [Guide](sql_part_1/sql_part_1.md) | Install MySQL on Mac. |
+| **07** | **Our First Database** | [07_first_database.sql](sql_part_1/07_first_database.sql) | Create and drop a database. |
+| **08** | **Our First Table** | [08_first_table.sql](sql_part_1/08_first_table.sql) | Create a table and add rows. |
+| **09** | **Database Queries** | [09_database_queries.sql](sql_part_1/09_database_queries.sql) | List and inspect databases. |
+| **10** | **CREATE Table** | [10_create_table.sql](sql_part_1/10_create_table.sql) | Pick column data types. |
+| **11** | **What are Constraints?** | [11_constraints.sql](sql_part_1/11_constraints.sql) | Add rules to columns. |
+| **12** | **Key Constraints** | [12_key_constraints.sql](sql_part_1/12_key_constraints.sql) | Primary keys and auto increment. |
+| **13** | **Primary & Foreign Keys** | [12_key_constraints.sql](sql_part_1/12_key_constraints.sql) | Link two tables. |
+| **14** | **INSERT into Table** | [14_insert.sql](sql_part_1/14_insert.sql) | Add one or many rows. |
+| **15** | **SELECT Command** | [15_select.sql](sql_part_1/15_select.sql) | Read rows back. |
+
+---
+
+## 🗺️ SQL Part 2 Chapters: Queries & Changes
+
+Study guide: [sql_part_2.md](sql_part_2/sql_part_2.md). Run `mysql -u root -p < 00_setup.sql` once inside `Backend/sql_part_2/`, then any lesson the same way.
+
+| Chapter | Topic | Code File Link | Description |
+| :---: | :--- | :--- | :--- |
+| **01** | **Where Clause** | [01_where.sql](sql_part_2/01_where.sql) | Filter rows. |
+| **02** | **Operators in Where** | [02_operators.sql](sql_part_2/02_operators.sql) | Arithmetic and comparison. |
+| **03** | **Frequently Used Operators** | [03_frequent_operators.sql](sql_part_2/03_frequent_operators.sql) | `AND`, `IN`, `BETWEEN`, `LIKE`. |
+| **04** | **Limit Clause** | [04_limit.sql](sql_part_2/04_limit.sql) | Cap the number of rows. |
+| **05** | **Order By Clause** | [05_order_by.sql](sql_part_2/05_order_by.sql) | Sort results. |
+| **06** | **Aggregate Functions** | [06_aggregate_functions.sql](sql_part_2/06_aggregate_functions.sql) | Count, sum, and average. |
+| **07** | **Group By Clause** | [07_group_by.sql](sql_part_2/07_group_by.sql) | Aggregate per group. |
+| **08** | **Having Clause** | [08_having.sql](sql_part_2/08_having.sql) | Filter groups. |
+| **09** | **General Order** | [09_general_order.sql](sql_part_2/09_general_order.sql) | Write clauses in order. |
+| **10** | **UPDATE Table** | [10_update.sql](sql_part_2/10_update.sql) | Change rows. |
+| **11** | **DELETE Table** | [11_delete.sql](sql_part_2/11_delete.sql) | Remove rows. |
+| **12** | **ALTER Table** | [12_alter.sql](sql_part_2/12_alter.sql) | Change columns. |
+| **13** | **TRUNCATE Table** | [13_truncate.sql](sql_part_2/13_truncate.sql) | Empty a table. |
+| **14** | **Practice Qs1** | [14_practice_1.sql](sql_part_2/14_practice_1.sql) | Group, sort, and filter. |
+| **15** | **Practice Qs2** | [15_practice_2.sql](sql_part_2/15_practice_2.sql) | Create, alter, and update. |
+
+---
+
+## 🗺️ Part 5 Chapters: Node with SQL
+
+Study guide: [part_5.md](part_5/part_5.md). Inside `Backend/part_5/`, run `npm install`, copy `.env.example` to `.env`, and run `mysql -u root -p < schema.sql`. Then start with `npm run dev`.
+
+| Chapter | Topic | Code File Link | Description |
+| :---: | :--- | :--- | :--- |
+| **01** | **Using Faker** | [01_using_faker.js](part_5/01_using_faker.js) | Generate fake users. |
+| **02** | **MySQL Package** | [02_mysql_package.js](part_5/02_mysql_package.js) | Connect Node to MySQL. |
+| **03** | **Using SQL from CLI** | [schema.sql](part_5/schema.sql) | Run a `.sql` file. |
+| **04** | **CREATE Table user** | [schema.sql](part_5/schema.sql) | Create the users table. |
+| **05** | **INSERT INTO user** | [05_insert_user.js](part_5/05_insert_user.js) | Insert with placeholders. |
+| **06** | **Insert in Bulk** | [06_insert_in_bulk.js](part_5/06_insert_in_bulk.js) | Insert 100 users at once. |
+| **07** | **Routing** | [07_routing.js](part_5/07_routing.js) | Plan the app's routes. |
+| **08** | **Home Route** | [08_home_route.js](part_5/08_home_route.js) | Count users. |
+| **09** | **Add Template** | [09_add_template.js](part_5/09_add_template.js) | Render the count with EJS. |
+| **10** | **Show Route** | [10_show_route.js](part_5/10_show_route.js) | List users in a table. |
+| **11** | **Edit Route** | [11_edit_route.js](part_5/11_edit_route.js) | Show the edit form. |
+| **12** | **Update Route** | [12_update_route.js](part_5/12_update_route.js) | Change a username. |

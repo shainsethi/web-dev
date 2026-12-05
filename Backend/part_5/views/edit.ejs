@@ -1,0 +1,16 @@
+<%- include("includes/head", { title: "Edit User" }) %>
+<main class="page">
+  <h1>Edit @<%= user.username %></h1>
+  <% if (error) { %>
+    <p class="error" role="alert"><%= error %></p>
+  <% } %>
+  <form class="card" action="/users/<%= user.id %>?_method=PATCH" method="post">
+    <label for="username">New username</label>
+    <input id="username" name="username" value="<%= username %>" maxlength="50" required>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required>
+    <button class="button">Save changes</button>
+  </form>
+  <a href="/users">Cancel</a>
+</main>
+<%- include("includes/footer") %>
