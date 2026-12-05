@@ -1,0 +1,19 @@
+{
+  "name": "node-sql-lessons",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file=.env 12_update_route.js",
+    "dev": "nodemon -e js,ejs,css --exec \"node --env-file=.env\" 12_update_route.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "10.6.0",
+    "ejs": "7.0.2",
+    "express": "5.3.0",
+    "method-override": "3.0.0",
+    "mysql2": "3.26.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.11"
+  }
+}

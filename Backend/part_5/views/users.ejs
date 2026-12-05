@@ -1,0 +1,25 @@
+<%- include("includes/head", { title: "All Users" }) %>
+<main class="page">
+  <h1>All Users</h1>
+  <% if (users.length === 0) { %>
+    <p class="muted">No users yet. Run 06_insert_in_bulk.js to add some.</p>
+  <% } else { %>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Username</th><th scope="col">Email</th><th scope="col">Action</th></tr>
+        </thead>
+        <tbody>
+          <% for (const user of users) { %>
+            <tr>
+              <td><%= user.username %></td>
+              <td><%= user.email %></td>
+              <td><a href="/users/<%= user.id %>/edit">Edit</a></td>
+            </tr>
+          <% } %>
+        </tbody>
+      </table>
+    </div>
+  <% } %>
+</main>
+<%- include("includes/footer") %>
