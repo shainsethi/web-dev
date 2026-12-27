@@ -36,6 +36,11 @@ Welcome to the Web Development Mastery Course! This repository contains a struct
 | **26** | **Backend Part 3: EJS Templating** | [Backend Part 3 Study Guide](Backend/part_3/part_3.md) | [Backend/part_3/](Backend/part_3/) |
 | **27** | **Backend Miscellaneous: POST & OOP** | [Miscellaneous Study Guide](Backend/miscellaneous/miscellaneous.md) | [Backend/miscellaneous/](Backend/miscellaneous/) |
 | **28** | **Backend Part 4: REST & CRUD** | [Backend Part 4 Study Guide](Backend/part_4/part_4.md) | [Backend/part_4/](Backend/part_4/) |
+| **29** | **SQL Part 1: Starting with SQL** | [SQL Part 1 Study Guide](Backend/sql_part_1/sql_part_1.md) | [Backend/sql_part_1/](Backend/sql_part_1/) |
+| **30** | **SQL Part 2: Queries & Changes** | [SQL Part 2 Study Guide](Backend/sql_part_2/sql_part_2.md) | [Backend/sql_part_2/](Backend/sql_part_2/) |
+| **31** | **Backend Part 5: Node with SQL** | [Backend Part 5 Study Guide](Backend/part_5/part_5.md) | [Backend/part_5/](Backend/part_5/) |
+| **32** | **MongoDB Part 1: Shell & CRUD** | [MongoDB Part 1 Study Guide](Backend/mongodb_part_1/mongodb_part_1.md) | [Backend/mongodb_part_1/](Backend/mongodb_part_1/) |
+| **33** | **MongoDB Part 2: Mongoose** | [MongoDB Part 2 Study Guide](Backend/mongodb_part_2/mongodb_part_2.md) | [Backend/mongodb_part_2/](Backend/mongodb_part_2/) |
 
 ---
 
@@ -58,7 +63,7 @@ Welcome to the Web Development Mastery Course! This repository contains a struct
 │   └── tailwindcss/                 # Tailwind CSS utility-first playground
 ├── Terminal/                        # Terminal commands, paths, & file management
 ├── Git/                             # Version control, branches, & GitHub workflows
-├── Backend/                         # Node.js, Express, EJS, OOP, & REST
+├── Backend/                         # Node.js, Express, EJS, REST, SQL, & MongoDB
 └── Js/                              # JavaScript module directories
     ├── README.md                    # Master JavaScript index
     ├── part_1/                      # REPL, dynamic typings, & operations

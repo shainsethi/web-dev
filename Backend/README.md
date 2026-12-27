@@ -188,3 +188,44 @@ Study guide: [part_5.md](part_5/part_5.md). Inside `Backend/part_5/`, run `npm i
 | **10** | **Show Route** | [10_show_route.js](part_5/10_show_route.js) | List users in a table. |
 | **11** | **Edit Route** | [11_edit_route.js](part_5/11_edit_route.js) | Show the edit form. |
 | **12** | **Update Route** | [12_update_route.js](part_5/12_update_route.js) | Change a username. |
+
+---
+
+## 🗺️ MongoDB Part 1 Chapters: Shell & CRUD
+
+Study guide: [mongodb_part_1.md](mongodb_part_1/mongodb_part_1.md). Start MongoDB as the guide shows, then run `docker exec mongodb mongosh --quiet 00_setup.js` and any lesson the same way.
+
+| Chapter | Topic | Code File Link | Description |
+| :---: | :--- | :--- | :--- |
+| **01** | **The Mongo Shell** | [01_mongo_shell.js](mongodb_part_1/01_mongo_shell.js) | Connect and run commands. |
+| **02** | **How We Store Data (BSON)** | [02_bson.js](mongodb_part_1/02_bson.js) | Compare JSON and BSON types. |
+| **03** | **Document & Collection** | [03_document_and_collection.js](mongodb_part_1/03_document_and_collection.js) | Group documents in collections. |
+| **04** | **INSERT in DB (insertOne)** | [04_insert_one.js](mongodb_part_1/04_insert_one.js) | Add one document. |
+| **05** | **INSERT in DB (insertMany)** | [05_insert_many.js](mongodb_part_1/05_insert_many.js) | Add several documents. |
+| **06** | **FIND in DB** | [06_find.js](mongodb_part_1/06_find.js) | Read and filter documents. |
+| **07** | **Query Operators** | [07_query_operators.js](mongodb_part_1/07_query_operators.js) | `$gt`, `$in`, `$or`, and more. |
+| **08** | **UPDATE in DB** | [08_update.js](mongodb_part_1/08_update.js) | Change documents with `$set`. |
+| **09** | **Nesting** | [09_nesting.js](mongodb_part_1/09_nesting.js) | Query objects and arrays. |
+| **10** | **DELETE in DB** | [10_delete.js](mongodb_part_1/10_delete.js) | Remove documents. |
+
+---
+
+## 🗺️ MongoDB Part 2 Chapters: Mongoose
+
+Study guide: [mongodb_part_2.md](mongodb_part_2/mongodb_part_2.md). Start MongoDB, run `npm install` once inside `Backend/mongodb_part_2/`, then run any lesson with `node 02_installation_and_setup.js`.
+
+| Chapter | Topic | Code File Link | Description |
+| :---: | :--- | :--- | :--- |
+| **01** | **What is Mongoose?** | [Guide](mongodb_part_2/mongodb_part_2.md) | See why Node apps use it. |
+| **02** | **Installation & Setup** | [02_installation_and_setup.js](mongodb_part_2/02_installation_and_setup.js) | Connect Node to MongoDB. |
+| **03** | **Schema** | [03_schema.js](mongodb_part_2/03_schema.js) | Describe a document's shape. |
+| **04** | **Models** | [04_models.js](mongodb_part_2/04_models.js) | Build a class for a collection. |
+| **05** | **Insert in Mongoose** | [05_insert.js](mongodb_part_2/05_insert.js) | Use `save()` and `create()`. |
+| **06** | **Insert Multiple** | [06_insert_multiple.js](mongodb_part_2/06_insert_multiple.js) | Add several documents. |
+| **07** | **Find in Mongoose** | [07_find.js](mongodb_part_2/07_find.js) | Read documents. |
+| **08** | **Update in Mongoose** | [08_update.js](mongodb_part_2/08_update.js) | Change documents and read counts. |
+| **09** | **FindAndUpdate** | [09_find_and_update.js](mongodb_part_2/09_find_and_update.js) | Update and get the document back. |
+| **10** | **Delete in Mongoose** | [10_delete.js](mongodb_part_2/10_delete.js) | Remove documents. |
+| **11** | **Schema Validations** | [11_schema_validations.js](mongodb_part_2/11_schema_validations.js) | Reject invalid data. |
+| **12** | **SchemaType Options** | [12_schematype_options.js](mongodb_part_2/12_schematype_options.js) | Use defaults, limits, and enums. |
+| **13** | **Validation in Updation & Errors** | [13_validation_in_updates.js](mongodb_part_2/13_validation_in_updates.js) | Validate updates and read errors. |

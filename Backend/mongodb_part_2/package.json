@@ -1,0 +1,11 @@
+{
+  "name": "mongoose-lessons",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node 02_installation_and_setup.js"
+  },
+  "dependencies": {
+    "mongoose": "9.13.6"
+  }
+}

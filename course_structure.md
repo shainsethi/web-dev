@@ -198,6 +198,18 @@ Connect Express to MySQL by building a small users app.
 - **Reference Notes**: [Backend Part 5 Study Guide (part_5.md)](Backend/part_5/part_5.md)
 - **Practice Folder**: [Backend/part_5/](Backend/part_5/)
 
+### 🍃 Module 32: MongoDB Part 1 (Shell & CRUD)
+Learn how MongoDB stores documents and change data from the Mongo shell.
+- **Topics**: The Mongo shell, BSON, documents and collections, `insertOne`, `insertMany`, `find`, query operators, updates, nesting, and deletes.
+- **Reference Notes**: [MongoDB Part 1 Study Guide (mongodb_part_1.md)](Backend/mongodb_part_1/mongodb_part_1.md)
+- **Practice Folder**: [Backend/mongodb_part_1/](Backend/mongodb_part_1/)
+
+### 🍃 Module 33: MongoDB Part 2 (Mongoose)
+Use MongoDB from Node with schemas, models, and validation.
+- **Topics**: Mongoose, setup, schemas, models, inserting, finding, updating, find and update, deleting, schema validations, SchemaType options, and validation in updates.
+- **Reference Notes**: [MongoDB Part 2 Study Guide (mongodb_part_2.md)](Backend/mongodb_part_2/mongodb_part_2.md)
+- **Practice Folder**: [Backend/mongodb_part_2/](Backend/mongodb_part_2/)
+
 ---
 
 ## 📈 Learning Recommendations
