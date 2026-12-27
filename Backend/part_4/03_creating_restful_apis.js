@@ -9,7 +9,13 @@ app.set("views", path.join(__dirname, "views"));
 app.use(express.static(path.join(__dirname, "public")));
 
 app.get("/", (req, res) => {
-  res.json({ resource: "posts", index: "GET /posts", create: "POST /posts" });
+  res.json(
+    {
+      resource: "posts",
+      index: "GET /posts",
+      create: "POST /posts"
+    }
+  );
 });
 
 app.listen(port, error => {

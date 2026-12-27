@@ -7,6 +7,8 @@ const port = process.env.PORT || 3000;
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
 app.use(express.static(path.join(__dirname, "public")));
+
+
 app.use(express.urlencoded({ extended: false }));
 app.use(express.json());
 
@@ -15,6 +17,7 @@ const posts = [
   { id: "2", username: "arjun", content: "CRUD finally makes sense" },
   { id: "3", username: "mira", content: "Routes are just patterns" },
 ];
+
 let nextId = 4;
 
 const readText = (value, maxLength) => {

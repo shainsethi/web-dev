@@ -1,6 +1,6 @@
 class Person {
   constructor(name) {
-    this.name = name;
+    this.name = name; //new.target
   }
 
   greet() {
@@ -23,7 +23,7 @@ class Teacher extends Person {
   }
 }
 
-const teacher = new Teacher("Kabir", "Math");
+const teacher = new Teacher("Kabir", "Math"); // new.target
 
 console.log("Inherited:", teacher.greet());
 console.log("Overridden:", teacher.role());
